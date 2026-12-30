@@ -1,5 +1,7 @@
 # Two matching numbers in EuroMillions need 36 tickets
 
+[![DOI](https://zenodo.org/badge/github/1518354905.svg)](https://doi.org/10.5281/zenodo.25800049)
+
 In EuroMillions 5 numbers from 1 to 50 are drawn. (There are also two stars, which we ignore.) How many tickets do you need so that **every possible draw** shares at least two numbers with one of your tickets?
 
 > **Theorem.** 36 tickets are enough, and 35 are not.
